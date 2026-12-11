@@ -1,41 +1,88 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Wellington%20Silva&fontSize=42&fontColor=f0f6fc&animation=twinkling&fontAlignY=34&desc=Desenvolvedor%20front-end&descAlignY=56&descAlign=50" width="100%" alt="" />
+<img src="assets/banner.svg" width="100%" alt="Wellington Silva, desenvolvedor front-end" />
 
-[![Digitando](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=700&color=8B949E&center=true&vCenter=true&width=640&height=40&lines=Interfaces+em+React+e+TypeScript;Pain%C3%A9is+com+dados+ao+vivo;TypeScript+%C2%B7+React+%C2%B7+Supabase)](https://git.io/typing-svg)
+[![O que eu faço](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=700&color=C9A15B&center=true&vCenter=true&width=680&height=42&lines=Interfaces+em+React+e+TypeScript;Pain%C3%A9is+com+dados+ao+vivo;O+mesmo+cuidado+no+celular+e+no+desktop)](https://github.com/Well152)
 
-</div>
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Well152)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/welll152_/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ykbFMrXdvC)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:welligtonsilvadev@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=f6f3ea)](https://github.com/Well152)
+[![Instagram](https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/welll152_/)
+[![Discord](https://img.shields.io/badge/Discord-161b22?style=for-the-badge&logo=discord&logoColor=5865F2)](https://discord.gg/ykbFMrXdvC)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=e3b341)](mailto:welligtonsilvadev@gmail.com)
 
 </div>
 
----
+<br>
 
-<div align="center">
+<table>
+  <tr>
+    <td width="58%" valign="top">
+
+### Sobre
 
 Construo telas em React e TypeScript, com dados ao vivo e o mesmo cuidado no celular e no desktop.
 
-**[Utopia](https://utopia1.lovable.app)** — painel do clã, com gold, war, sorteio e cadastro.  
-Código em [Well152/utopia1](https://github.com/Well152/utopia1).
+- Interfaces claras, do primeiro clique ao detalhe
+- Painéis que atualizam sozinhos
+- Código organizado para continuar no dia seguinte
+
+    </td>
+    <td width="42%" valign="middle">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Well152&theme=github_dark" alt="Resumo do GitHub" />
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Em destaque
+
+<table>
+  <tr>
+    <td width="72" valign="top">
+      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" alt="" />
+    </td>
+    <td valign="top">
+
+**[Utopia](https://utopia1.lovable.app)**
+
+Painel do clã, com gold, war, sorteio e cadastro. Feito para várias pessoas usarem ao mesmo tempo.
+
+[Abrir o site](https://utopia1.lovable.app) · [Ver o código](https://github.com/Well152/utopia1)
+
+    </td>
+  </tr>
+</table>
+
+<br>
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,tailwind,vite,supabase,nodejs,html,css&theme=dark" alt="TypeScript, React, Tailwind CSS, Vite, Supabase, Node.js, HTML e CSS" />
+<table>
+  <tr>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" /><br><sub>TypeScript</sub></td>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" /><br><sub>React</sub></td>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind CSS" /><br><sub>Tailwind</sub></td>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" alt="Vite" /><br><sub>Vite</sub></td>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" alt="Supabase" /><br><sub>Supabase</sub></td>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" /><br><sub>Node.js</sub></td>
+    <td align="center" width="14%"><img src="https://skillicons.dev/icons?i=html,css&theme=dark" width="48" alt="HTML e CSS" /><br><sub>HTML · CSS</sub></td>
+  </tr>
+</table>
+
+<br>
 
 ### Atividade
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Well152&theme=github_dark" alt="Resumo do GitHub" />
+<div align="center">
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Well152&theme=github_dark" alt="Linguagens" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Well152&theme=github_dark&utcOffset=-3" alt="Horários em que mais contribuo, no fuso de Brasília" />
 
-<img src="https://streak-stats.demolab.com?user=Well152&theme=github-dark&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=F0F6FC&sideLabels=8B949E&dates=8B949E" alt="Sequência de contribuições" />
+<br>
 
-### Contribuições
+<img src="https://streak-stats.demolab.com?user=Well152&theme=github-dark&hide_border=true&background=0D1117&ring=E3B341&fire=E3B341&currStreakLabel=F6F3EA&sideLabels=B7B1A4&dates=8B949E&stroke=21262D" alt="Sequência de contribuições" />
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
@@ -43,6 +90,6 @@ Código em [Well152/utopia1](https://github.com/Well152/utopia1).
   <img alt="Animação das contribuições" src="assets/github-snake-dark.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
