@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" width="100%" alt="Wellington Silva, desenvolvedor front-end" />
+<img src="assets/banner.svg?v=3" width="100%" alt="Wellington Silva, desenvolvedor front-end" />
 
-[![O que eu faço](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=700&color=C9A15B&center=true&vCenter=true&width=680&height=42&lines=Interfaces+em+React+e+TypeScript;Pain%C3%A9is+com+dados+ao+vivo;O+mesmo+cuidado+no+celular+e+no+desktop)](https://github.com/Well152)
+[![O que eu faço](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=700&color=C9A15B&center=true&vCenter=true&width=680&height=42&lines=Interfaces+em+React+e+TypeScript;Dados+ao+vivo+na+tela;O+mesmo+cuidado+no+celular+e+no+desktop)](https://github.com/Well152)
 
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=f6f3ea)](https://github.com/Well152)
 [![Instagram](https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/welll152_/)
@@ -22,7 +22,7 @@
 Construo telas em React e TypeScript, com dados ao vivo e o mesmo cuidado no celular e no desktop.
 
 - Interfaces claras, do primeiro clique ao detalhe
-- Painéis que atualizam sozinhos
+- Telas que acompanham o dado na hora
 - Código organizado para continuar no dia seguinte
 
     </td>
@@ -45,7 +45,7 @@ Construo telas em React e TypeScript, com dados ao vivo e o mesmo cuidado no cel
 
 **[Utopia](https://utopia1.lovable.app)**
 
-Painel do clã, com gold, war, sorteio e cadastro. Feito para várias pessoas usarem ao mesmo tempo.
+Site do clã, com gold, war, sorteio e cadastro. Feito para várias pessoas usarem ao mesmo tempo.
 
 [Abrir o site](https://utopia1.lovable.app) · [Ver o código](https://github.com/Well152/utopia1)
 

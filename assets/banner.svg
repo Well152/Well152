@@ -59,7 +59,7 @@
     <rect x="72" y="92" width="36" height="3" fill="url(#gold)"/>
     <text x="72" y="132" fill="#e3b341" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5.5">DESENVOLVEDOR FRONT-END</text>
     <text x="70" y="204" fill="#f7f4ee" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700">Wellington Silva</text>
-    <text x="72" y="250" fill="#b7b1a4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Interfaces, painéis e produtos web</text>
+    <text x="72" y="250" fill="#b7b1a4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">React e TypeScript, do layout ao detalhe</text>
 
     <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2.2" fill="#d9d3c7">
       <text x="72" y="318">REACT</text>
