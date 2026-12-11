@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Wellington Silva, desenvolvedor front-end" />
+<img src="assets/banner.svg?v=2" width="100%" alt="Wellington Silva, desenvolvedor front-end" />
 
 [![O que eu faço](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=700&color=C9A15B&center=true&vCenter=true&width=680&height=42&lines=Interfaces+em+React+e+TypeScript;Pain%C3%A9is+com+dados+ao+vivo;O+mesmo+cuidado+no+celular+e+no+desktop)](https://github.com/Well152)
 

@@ -1,38 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Wellington Silva, desenvolvedor front-end">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Wellington Silva, desenvolvedor front-end">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090b10"/>
-      <stop offset="0.55" stop-color="#10151f"/>
-      <stop offset="1" stop-color="#1a140c"/>
+      <stop offset="0" stop-color="#07090e"/>
+      <stop offset="0.62" stop-color="#10141c"/>
+      <stop offset="1" stop-color="#1c160e"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8a6a2f"/>
-      <stop offset="0.5" stop-color="#f3d48a"/>
-      <stop offset="1" stop-color="#c9a15b"/>
+    <radialGradient id="glow" cx="0.84" cy="0.42" r="0.42">
+      <stop offset="0" stop-color="#e3b341" stop-opacity="0.28"/>
+      <stop offset="0.45" stop-color="#1f6feb" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#07090e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8d6b32"/>
+      <stop offset="0.45" stop-color="#f6e2a8"/>
+      <stop offset="1" stop-color="#b8893e"/>
     </linearGradient>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f6e2a8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1280" height="420"/>
+    </clipPath>
     <style>
-      .orb { transform-box: fill-box; transform-origin: center; }
-      .a { animation: drift 9s ease-in-out infinite alternate; }
-      .b { animation: drift 12s ease-in-out infinite alternate-reverse; }
-      .line { animation: glow 3.6s ease-in-out infinite; }
-      @keyframes drift {
-        from { transform: translate(0px, 0px); }
-        to { transform: translate(70px, 24px); }
+      .spin { transform-box: view-box; transform-origin: 1068px 188px; animation: spin 22s linear infinite; }
+      .spin2 { transform-box: view-box; transform-origin: 1068px 188px; animation: spin 34s linear infinite reverse; }
+      .sheen { animation: sweep 7.5s ease-in-out infinite; }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes sweep {
+        0% { transform: translateX(-280px); opacity: 0; }
+        12% { opacity: 1; }
+        55% { transform: translateX(1460px); opacity: 0; }
+        100% { transform: translateX(1460px); opacity: 0; }
       }
-      @keyframes glow {
-        0%, 100% { opacity: 0.45; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
         50% { opacity: 1; }
       }
     </style>
   </defs>
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <circle class="orb a" cx="160" cy="70" r="88" fill="#1f6feb" opacity="0.38" filter="url(#soft)"/>
-  <circle class="orb b" cx="1040" cy="250" r="120" fill="#e3b341" opacity="0.28" filter="url(#soft)"/>
-  <text x="72" y="128" fill="#e3b341" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="6">FRONT-END</text>
-  <text x="72" y="188" fill="#f6f3ea" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700">Wellington Silva</text>
-  <text x="72" y="232" fill="#b7b1a4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Interfaces, painéis e produtos web</text>
-  <rect class="line" x="72" y="262" width="168" height="3" rx="1.5" fill="url(#gold)"/>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#glow)"/>
+
+    <g stroke="#f6f3ea" stroke-opacity="0.045" stroke-width="1">
+      <path d="M80 0 V420 M160 0 V420 M240 0 V420 M320 0 V420 M400 0 V420 M480 0 V420 M560 0 V420 M640 0 V420 M720 0 V420 M800 0 V420 M880 0 V420 M960 0 V420 M1040 0 V420 M1120 0 V420 M1200 0 V420"/>
+      <path d="M0 70 H1280 M0 140 H1280 M0 210 H1280 M0 280 H1280 M0 350 H1280"/>
+    </g>
+
+    <path d="M36 36 H92 M36 36 V92" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <path d="M1244 384 H1188 M1244 384 V328" fill="none" stroke="url(#gold)" stroke-width="2"/>
+
+    <rect class="sheen" x="0" y="0" width="140" height="420" fill="url(#sheen)"/>
+
+    <rect x="72" y="92" width="36" height="3" fill="url(#gold)"/>
+    <text x="72" y="132" fill="#e3b341" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5.5">DESENVOLVEDOR FRONT-END</text>
+    <text x="70" y="204" fill="#f7f4ee" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700">Wellington Silva</text>
+    <text x="72" y="250" fill="#b7b1a4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Interfaces, painéis e produtos web</text>
+
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2.2" fill="#d9d3c7">
+      <text x="72" y="318">REACT</text>
+      <text x="168" y="318" fill="#e3b341">·</text>
+      <text x="188" y="318">TYPESCRIPT</text>
+      <text x="336" y="318" fill="#e3b341">·</text>
+      <text x="356" y="318">SUPABASE</text>
+    </g>
+    <rect class="pulse" x="72" y="338" width="92" height="2" fill="url(#gold)"/>
+
+    <circle class="spin" cx="1068" cy="188" r="118" fill="none" stroke="#e3b341" stroke-opacity="0.85" stroke-width="1.25" stroke-dasharray="16 12"/>
+    <circle class="spin2" cx="1068" cy="188" r="104" fill="none" stroke="#8eb6f0" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 9"/>
+    <circle cx="1068" cy="188" r="86" fill="#0c0f16" stroke="url(#gold)" stroke-width="1.5"/>
+    <text x="1068" y="204" text-anchor="middle" fill="url(#gold)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="1">WS</text>
+  </g>
 </svg>
