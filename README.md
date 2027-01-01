@@ -85,9 +85,9 @@ Site do clã, com gold, war, sorteio e cadastro. Feito para várias pessoas usar
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-  <img alt="Animação das contribuições" src="assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg?v=20261211" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg?v=20261211" />
+  <img alt="Animação das contribuições" src="assets/github-snake-dark.svg?v=20261211" />
 </picture>
 
 <img src="assets/footer.svg" width="100%" alt="" />
